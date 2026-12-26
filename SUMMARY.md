@@ -1,12 +1,12 @@
 # Table of contents
 
 * [文武帮助中心](README.md)
-* [最新免费共享小火箭账号/已购shadowrocket共享Apple ID，小火箭账号购买，美区小火箭（2026年11月9日）](free-shadowrocket.md)
-* [超全IPTV、APTV、TVBox直播源和TV观看工具（2026年11月2日）](iptv.md)
+* [最新免费共享小火箭账号/已购shadowrocket共享Apple ID，小火箭账号购买，美区小火箭（2026年12月26日）](free-shadowrocket.md)
+* [超全IPTV、APTV、TVBox直播源和TV观看工具（2026年12月26日）](iptv.md)
 * [Just My Socks:搬瓦工官方2026最新翻墙服务，多条线路，IP不怕被墙，支持ChatGPT](justmysocks.md)
 * [【国内暂无现货，已下架】可在中国漫游的新西兰Skinny电话卡，免费收短信保号成本低](skinny.md)
 
-## IPTV <a href="#iptv-all" id="iptv-all"></a>
+## <i class="fa-tv-retro">:tv-retro:</i> IPTV <a href="#iptv-all" id="iptv-all"></a>
 
 * [IPTV自带直播源播放工具，替代电视家直播的APP（2026年10月11日）](iptv-all/tv-app.md)
 * [TVBox播放工具、播放源、使用教程](iptv-all/tvbox.md)
@@ -17,7 +17,7 @@
 * [TiviMate 如何添加 m3u 在线直播源](iptv-all/tivimate-ru-he-tian-jia-m3u-zai-xian-zhi-bo-yuan.md)
 * [APTV如何添加在线直播源](iptv-all/aptv.md)
 
-## Apple ID
+## <i class="fa-apple">:apple:</i> Apple ID
 
 * [Apple ID 商品分类](apple-id/apple-id-shang-pin-fen-lei.md)
 * [疑难解答](apple-id/yi-nan-jie-da/README.md)
@@ -26,7 +26,7 @@
   * [修改密码密保](apple-id/yi-nan-jie-da/xiu-gai-mi-ma-mi-bao.md)
   * [帐号解锁与找回](apple-id/yi-nan-jie-da/zhang-hao-jie-suo-yu-zhao-hui.md)
 
-## 小火箭 <a href="#shadowrocket" id="shadowrocket"></a>
+## <i class="fa-rocket-launch">:rocket-launch:</i> 小火箭 <a href="#shadowrocket" id="shadowrocket"></a>
 
 * [Shadowrocket小火箭独享号和共享号的优缺点](shadowrocket/shadowrocket-xiao-huo-jian-du-xiang-hao-he-gong-xiang-hao-de-you-que-dian.md)
 * [Shadowrocket小火箭独享号](shadowrocket/shadowrocket-duxiang/README.md)
@@ -45,7 +45,7 @@
 
 * [【2026.11亲测可用】支付宝/微信充值 ChatGPT Plus/Pro、体验 Astra、Sol、Terra、Luna｜代充完整指南](chatgpt/2026.11-qin-ce-ke-yong-zhi-fu-bao-wei-xin-chong-zhi-chatgpt-pluspro-ti-yan-astrasolterraluna-dai-cho.md)
 
-## 文档中心 <a href="#knowledge" id="knowledge"></a>
+## <i class="fa-treasure-chest">:treasure-chest:</i> 文档中心 <a href="#knowledge" id="knowledge"></a>
 
 * [【Windows】 Clash Verge Rev（自动导入）](knowledge/windows-clash-verge-rev.md)
 * [【Windows】 Clash 使用教程](knowledge/windows-clash.md)

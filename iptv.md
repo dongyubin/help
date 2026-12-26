@@ -1,10 +1,10 @@
 ---
 description: >-
-  2026年11月更新，国内直播源，五星体育直播源，TVBox直播源，EPG节目单，自带直播源播放工具，IPTV电视直播源、APTV电视直播源、IPTV直播软件、IPTV直播源M3U、TV观看工具,iptv最新可用直播源iptv4/iptv6,IPTV图标库,电视家替代APP
+  2026年12月更新，国内直播源，五星体育直播源，TVBox直播源，EPG节目单，自带直播源播放工具，IPTV电视直播源、APTV电视直播源、IPTV直播软件、IPTV直播源M3U、TV观看工具,iptv最新可用直播源iptv4/iptv6,IPTV图标库,电视家替代APP
 icon: tv-retro
 ---
 
-# 超全IPTV、APTV、TVBox直播源和TV观看工具（2026年11月2日）
+# 超全IPTV、APTV、TVBox直播源和TV观看工具（2026年12月26日）
 
 ![IPTV直播源&工具](https://b2.wwkejishe.top/WP-CDN-02/uPic/2022091029.webp)
 
@@ -38,9 +38,9 @@ icon: tv-retro
 * 支持 `APTV`（Apple TV） 、Televizo、Tivimate（有 Xtream Codes 协议的软件，**非M3U链接地址**）
 * 3 条对于不同运营商的优化线路
 
-| **常用频道类目**        | **试用版（2 小时，创建即激活）**                                                          | **季卡（90天）**                                                                    | **年卡（365天）**                                                                   |
+| **常用频道类目**        | **试用版（1天）**                                                                  | **季卡（90天）**                                                                    | **年卡（365天）**                                                                   |
 | ----------------- | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ |
-| 价格                | [3元](https://shop.wwkejishe.top/buy/33)（[备用地址](https://fk.wwkjs.top/buy/33)） | [110元](https://shop.wwkejishe.top/buy/34)（[备用地址](https://fk.wwkjs.top/buy/34)） | [330元](https://shop.wwkejishe.top/buy/35)（[备用地址](https://fk.wwkjs.top/buy/35)） |
+| 价格                | [5元](https://shop.wwkejishe.top/buy/33)（[备用地址](https://fk.wwkjs.top/buy/33)） | [140元](https://shop.wwkejishe.top/buy/34)（[备用地址](https://fk.wwkjs.top/buy/34)） | [400元](https://shop.wwkejishe.top/buy/35)（[备用地址](https://fk.wwkjs.top/buy/35)） |
 | 央视、卫视             | ✅                                                                            | ✅                                                                              | ✅                                                                              |
 | 港澳台               | ✅                                                                            | ✅                                                                              | ✅                                                                              |
 | 国内体育              | ✅                                                                            | ✅                                                                              | ✅                                                                              |

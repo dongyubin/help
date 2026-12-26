@@ -1,13 +1,13 @@
 ---
 description: >-
-  2026年11月更新🚀免费共享Shadowrocket（小火箭）账号,Quantumult X，圈x，stash，小火箭节点，🚀 免费订阅地址，🚀
+  2026年12月更新🚀免费共享Shadowrocket（小火箭）账号,Quantumult X，圈x，stash，小火箭节点，🚀 免费订阅地址，🚀
   免费节点，🚀
   每天更新一次，共享节点，节点质量高可用，完全免费。免费clash订阅地址，免费翻墙，免费科学上网，免费梯子，免费ss/v2ray/trojan/clash节点，谷歌商店，翻墙梯子，Openai
   ChatGPT账号,代理
 coverY: 0
 ---
 
-# 最新免费共享小火箭账号/已购shadowrocket共享Apple ID，小火箭账号购买，美区小火箭（2026年11月9日）
+# 最新免费共享小火箭账号/已购shadowrocket共享Apple ID，小火箭账号购买，美区小火箭（2026年12月26日）
 
 * [小火箭共享账号每日更新](https://ios.wwkejishe.top/)
 * 美区 AppleID 成品独享账号：[小火箭 Shadowrocket 成品号 美国区](https://shop.wwkejishe.top/buy/6)（付费共享号近期不稳定已下架，**账号购买后可以修改密码、密保，并永久使用**）
@@ -53,7 +53,7 @@ TG群：[wwkjs888](https://t.me/wwkjs888)（进群不定期更新免费订阅节
 * [福利：免费领取京豆](https://www.wangdu.site/software/950.html)
 * [Skinny 手机卡](https://fk.wwkejishe.top/buy/13)（[常见问题指南](https://www.wangdu.site/fuliyouhui/2019.html)）：0月租稳定使用的新西兰手机卡，可用来注册 **脸书、推特、Telegram、Gmail、Tiktok、ChatGPT**（价格优惠，先到先得）
 * [2026年最高性价比电信移动联通流量卡推荐](https://www.wangdu.site/fuliyouhui/2112.html)
-* [IPTV](https://www.wangdu.site/software/av-read/339.html): 2026年11月更新📺IPTV电视直播源、APTV电视直播源、IPTV直播软件、超全中国+台港澳+海外IPTV直播源M3U、TV观看工具，iptv最新可用直播源iptv4/iptv6
+* [IPTV](https://www.wangdu.site/software/av-read/339.html): 2026年12月更新📺IPTV电视直播源、APTV电视直播源、IPTV直播软件、超全中国+台港澳+海外IPTV直播源M3U、TV观看工具，iptv最新可用直播源iptv4/iptv6
 
 ## 🔥推荐Ti子服务器
 
@@ -302,6 +302,21 @@ YepFast解锁图
 * 备用网址: [FlyingBird](https://fbweb02.flyingbird.id/auth/register?code=jvQ5)
 * 备用网址: [FlyingBird](https://web02.fbcn.pro/auth/register?code=jvQ5)
 
+{% hint style="info" %}
+**圣诞元旦双蛋活动**
+
+圣诞快乐，新年快乐！感谢大家这一年的支持，双蛋优惠来了：
+
+* **年付：** 优惠码 `fb26sd80`，在站内年付 8 折的基础上再打 8 折，折上折低至 **6.4 折**。
+* **月付/季付/半年付：** 优惠码 `fb26sd85`，享 **8.5 折**。
+
+**怎么用：** 选好套餐，下单时填入优惠码，价格会自动减免。
+
+**活动时间：** 即日起至 **2027 年 1 月 31 日**。
+
+**套餐调价提醒：** 套餐价格将从 **2027 年 1 月 1 日**起调整，每 100G 涨 5 元。为了给大家一个缓冲期，这次活动特意延长到 1 月底。**2027 年 1 月 1 日前下单，按现在的价格打折；2027 年 1 月 1 日起下单，按新价格打折。**
+{% endhint %}
+
 套餐：
 
 * 100GB / 15元 / 30 天
@@ -328,14 +343,16 @@ FlyingBird测速图
 
 * 备用地址：[鹿语云](https://czolvxmh.luyuyun.link)
 
-**活动内容如下：**
+{% hint style="info" %}
+**圣诞 & 元旦「双旦」活动公告**
 
-* 季付/半年付85折，优惠码：`202685`
-* 年付8折，优惠码：`202680`
+**活动时间：** 即日起至 **2027/1/5 23:59**。
 
-**活动有效期：**
+**活动内容：**
 
-即日起至 2026/10/8 23:59
+* **季付/半年付 85 折**，优惠码：`202785`
+* **年付 8 折**，优惠码：`202780`
+{% endhint %}
 
 套餐
 
